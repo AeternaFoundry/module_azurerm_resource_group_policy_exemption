@@ -50,7 +50,7 @@ EOT
         contains(["Mitigated", "Waiver"], v.exemption_category)
       )
     ])
-    error_message = "must be one of: Mitigated, Waiver"
+    error_message = "must be one of: \"Mitigated\", \"Waiver\""
   }
   validation {
     condition = alltrue([
